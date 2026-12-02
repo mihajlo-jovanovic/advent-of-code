@@ -1,9 +1,10 @@
 (ns day2.core
+  (:require [clojure.string :as str])
   (:gen-class))
 
 (defn parse-input
   [input]
-  (clojure.string/trim-newline input))
+  (str/trim-newline input))
 
 (def waypoints "roygbv")
 (def n (count waypoints))
